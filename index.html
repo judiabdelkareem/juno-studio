@@ -85,5 +85,15 @@ footer{text-align:center;padding:30px;color:#817d73;font-size:12px}
 © 2026 JUNO Studio. All rights reserved.
 </footer>
 
+  <script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/sw.js");
+  });
+}
+</script>
+
+</body>
+</html>
 </body>
 </html>
