@@ -1,93 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JUNO Studio | Digital Essentials</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#faf8f4;color:#292720}
+header{padding:25px 8%;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:25px;letter-spacing:4px;font-weight:bold}
+nav a{color:#292720;text-decoration:none;margin-left:22px;font-size:13px}
+.hero{text-align:center;padding:100px 20px 90px;background:#eee9df}
+.hero p{font-size:12px;letter-spacing:3px;margin-bottom:20px}
+h1{font-size:clamp(38px,7vw,65px);font-weight:400;margin-bottom:20px}
+.hero h2{font-size:16px;font-weight:normal;color:#68645b;margin-bottom:30px}
+.btn{display:inline-block;background:#292720;color:white;padding:15px 27px;text-decoration:none;font-size:13px}
+section{padding:75px 8%}
+.section-title{text-align:center;font-size:30px;font-weight:400;margin-bottom:12px}
+.sub{text-align:center;color:#817d73;font-size:14px;margin-bottom:45px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:25px}
+.product{background:#fff;padding:18px;border:1px solid #eeeae2}
+.cover{height:220px;background:#eee9df;display:flex;align-items:center;justify-content:center;text-align:center;color:#625d53;letter-spacing:2px;font-size:19px}
+.product h3{font-size:18px;font-weight:500;margin:20px 0 9px}
+.product p{font-size:13px;color:#817d73;line-height:1.7}
+.price{margin:15px 0;font-size:15px}
+.product a{display:inline-block;color:#292720;font-size:13px;margin-top:10px}
+.tag{font-size:10px;letter-spacing:2px;color:#777;margin-top:15px}
+.about{text-align:center;background:#eee9df}
+.about p{max-width:520px;margin:20px auto 0;line-height:1.8;color:#68645b;font-size:14px}
+footer{text-align:center;padding:30px;color:#817d73;font-size:12px}
+@media(max-width:600px){header{padding:20px 5%}nav a{margin-left:10px;font-size:11px}.hero{padding:75px 15px}}
+</style>
+</head>
+<body>
+
 <header>
-  <a href="#" class="logo">JUNO.</a>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#shop">Shop</a>
-    <a href="#about">About</a>
-  </nav>
+<div class="logo">JUNO</div>
+<nav>
+<a href="#shop">SHOP</a>
+<a href="#about">ABOUT</a>
+</nav>
 </header>
 
-<main>
-<section class="hero" id="home">
-  <div class="eyebrow">Welcome to Juno Studio</div>
-  <h1>Make space for<br><span>better ideas.</span></h1>
-  <p>
-    Thoughtfully designed digital essentials
-    to bring more creativity, clarity and simplicity
-    into your everyday life.
-  </p>
-  <div><a class="btn" href="#shop">EXPLORE COLLECTION</a></div>
-</section>
+<div class="hero">
+<p>JUNO STUDIO</p>
+<h1>Make space for<br>what matters.</h1>
+<h2>Thoughtful digital products for a more organized life.</h2>
+<a class="btn" href="#shop">EXPLORE COLLECTION</a>
+</div>
 
-<section class="section" id="shop">
-  <div class="section-heading">
-    <div>
-      <div class="eyebrow">THE COLLECTION</div>
-      <h2>Digital essentials.</h2>
-    </div>
-    <p>Designed with purpose. Made for you.</p>
-  </div>
+<section id="shop">
+<h2 class="section-title">The Collection</h2>
+<p class="sub">Simple tools. Better everyday routines.</p>
 
-  <div class="products">
-    <article class="product-card">
-      <div class="product-art">
-        <div class="art-text">The Art of<br>Planning.</div>
-      </div>
-      <div class="product-info">
-        <h3>Digital Planner</h3>
-        <p>A simple space to organize your days and ideas.</p>
-        <div class="product-bottom">
-          <span>Coming soon</span>
-          <a href="#contact">Discover</a>
-        </div>
-      </div>
-    </article>
+<div class="products">
 
-    <article class="product-card">
-      <div class="product-art">
-        <div class="art-text">Create.<br>Organize.</div>
-      </div>
-      <div class="product-info">
-        <h3>Creative Templates</h3>
-        <p>Beautiful templates for your next big idea.</p>
-        <div class="product-bottom">
-          <span>Coming soon</span>
-          <a href="#contact">Discover</a>
-        </div>
-      </div>
-    </article>
+<div class="product">
+<div class="cover">YOUR MONTH<br>YOUR PLAN</div>
+<div class="tag">FREE DOWNLOAD</div>
+<h3>Student Planner</h3>
+<p>Organize your study sessions, assignments, habits and weekly goals.</p>
+<div class="price">Free</div>
+<a href="planner.html">GET YOUR PLANNER →</a>
+</div>
 
-    <article class="product-card">
-      <div class="product-art">
-        <div class="art-text">A Better<br>Everyday.</div>
-      </div>
-      <div class="product-info">
-        <h3>Lifestyle Guides</h3>
-        <p>Digital guides for a more intentional lifestyle.</p>
-        <div class="product-bottom">
-          <span>Coming soon</span>
-          <a href="#contact">Discover</a>
-        </div>
-      </div>
-    </article>
-  </div>
+<div class="product">
+<div class="cover">STUDY<br>SMARTER</div>
+<div class="tag">COMING SOON</div>
+<h3>Digital Study Kit</h3>
+<p>A collection of study templates, revision trackers and planning tools.</p>
+<div class="price">$4.99</div>
+<a href="mailto:hello@junostudio.com">COMING SOON</a>
+</div>
+
+</div>
 </section>
 
 <section class="about" id="about">
-  <div class="eyebrow">OUR PHILOSOPHY</div>
-  <h2>Less noise. More meaning.</h2>
-  <p>
-    JUNO Studio is a digital creative space built around
-    thoughtful design, useful ideas and everyday simplicity.
-    We believe that the little details make a big difference.
-  </p>
+<h2 class="section-title">A little more intention.</h2>
+<p>JUNO Studio creates simple digital essentials to help you organize your time, focus on your goals and make room for what matters.</p>
 </section>
-</main>
 
-<footer id="contact">
-  <div class="logo">JUNO.</div>
-  <p>© 2026 JUNO STUDIO. All rights reserved.</p>
-  <a href="mailto:hello@example.com">Get in touch ↗️</a>
+<footer>
+© 2026 JUNO Studio. All rights reserved.
 </footer>
 
 </body>
