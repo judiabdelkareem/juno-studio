@@ -1,99 +1,236 @@
-<!DOCTYPE html>
-<html lang="en">
+
+<!doctype html>
+<html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>JUNO Studio | Digital Essentials</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10342d">
+<title>Study with Judi | Learn smarter</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:#faf8f4;color:#292720}
-header{padding:25px 8%;display:flex;justify-content:space-between;align-items:center}
-.logo{font-size:25px;letter-spacing:4px;font-weight:bold}
-nav a{color:#292720;text-decoration:none;margin-left:22px;font-size:13px}
-.hero{text-align:center;padding:100px 20px 90px;background:#eee9df}
-.hero p{font-size:12px;letter-spacing:3px;margin-bottom:20px}
-h1{font-size:clamp(38px,7vw,65px);font-weight:400;margin-bottom:20px}
-.hero h2{font-size:16px;font-weight:normal;color:#68645b;margin-bottom:30px}
-.btn{display:inline-block;background:#292720;color:white;padding:15px 27px;text-decoration:none;font-size:13px}
-section{padding:75px 8%}
-.section-title{text-align:center;font-size:30px;font-weight:400;margin-bottom:12px}
-.sub{text-align:center;color:#817d73;font-size:14px;margin-bottom:45px}
-.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:25px}
-.product{background:#fff;padding:18px;border:1px solid #eeeae2}
-.cover{height:220px;background:#eee9df;display:flex;align-items:center;justify-content:center;text-align:center;color:#625d53;letter-spacing:2px;font-size:19px}
-.product h3{font-size:18px;font-weight:500;margin:20px 0 9px}
-.product p{font-size:13px;color:#817d73;line-height:1.7}
-.price{margin:15px 0;font-size:15px}
-.product a{display:inline-block;color:#292720;font-size:13px;margin-top:10px}
-.tag{font-size:10px;letter-spacing:2px;color:#777;margin-top:15px}
-.about{text-align:center;background:#eee9df}
-.about p{max-width:520px;margin:20px auto 0;line-height:1.8;color:#68645b;font-size:14px}
-footer{text-align:center;padding:30px;color:#817d73;font-size:12px}
-@media(max-width:600px){header{padding:20px 5%}nav a{margin-left:10px;font-size:11px}.hero{padding:75px 15px}}
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap');
+:root{--ink:#12372f;--green:#2f7565;--mint:#82b8aa;--gold:#edae3f;--paper:#f4f7f5;--muted:#6e7c77}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#edf1ef;color:var(--ink);font-family:"Cairo",Tahoma,Arial,sans-serif}
+.page{max-width:1120px;margin:28px auto;background:var(--paper);box-shadow:0 12px 40px #173c3010;overflow:hidden}
+nav{height:76px;background:var(--ink);color:white;display:flex;align-items:center;justify-content:space-between;padding:0 7%}
+.brand{font-weight:800;font-size:17px}
+.navlinks{display:flex;gap:34px}
+.navlinks a{color:#d4e0db;text-decoration:none;font-size:14px}
+.navlinks a:hover{color:var(--gold)}
+.hero{background:var(--ink);color:white;min-height:410px;padding:54px 7%;display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:center}
+.hero-copy{text-align:right}
+.eyebrow{color:var(--gold);font-size:14px;font-weight:700;margin:0 0 10px}
+h1{font-size:clamp(38px,5vw,58px);line-height:1.25;margin:0 0 18px;font-weight:900;letter-spacing:-1px}
+.hero-copy>p:not(.eyebrow){color:#c6d4ce;font-size:17px;line-height:1.9;max-width:520px;margin:0 0 24px}
+.primary{border:0;border-radius:30px;background:var(--gold);color:#263b31;font-family:inherit;font-weight:800;padding:13px 34px;cursor:pointer;transition:.2s}
+.primary:hover{transform:translateY(-2px);filter:brightness(1.05)}
+.timer-wrap{display:flex;justify-content:center}
+.timer{width:280px;height:280px;border-radius:50%;border:25px solid var(--green);display:flex;align-items:center;justify-content:center;position:relative}
+.timer:after{content:"";position:absolute;width:17px;height:17px;border-radius:50%;background:var(--gold);top:-9px;right:5px}
+.timer-inner{text-align:center}
+.time{font-size:48px;line-height:1.2;font-weight:900;color:var(--gold);font-variant-numeric:tabular-nums}
+.timer-label{font-size:13px;color:#d0dcd6}
+.section{padding:54px 6%}
+.section-head{text-align:right;margin-bottom:30px}
+.section h2{font-size:32px;margin:0 0 5px;font-weight:900}
+.section-head p{margin:0;color:var(--muted);font-size:14px}
+.methods{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.method{background:white;border-radius:14px;padding:26px 24px;min-height:190px;box-shadow:0 5px 18px #173c3008}
+.dot{width:24px;height:24px;border-radius:50%;margin-bottom:12px}
+.method h3{font-size:19px;margin:0 0 8px}
+.method p{font-size:14px;line-height:1.85;color:#6f7975;margin:0}
+.research{background:var(--green);color:white;padding:58px 9%;text-align:right}
+.research h2{font-size:32px;line-height:1.4;margin:0 0 12px}
+.research p{color:#d6e5df;line-height:1.9;max-width:650px;margin:0 0 18px}
+.source{font-size:12px;color:#d6e5df}
+.plan{padding:55px 7% 65px}
+.plan h2{text-align:right;font-size:31px;margin:0 0 30px}
+.plan-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.plan-item h3{font-size:18px;color:var(--green);margin:0 0 8px}
+.plan-item p{font-size:14px;line-height:1.9;color:#6d7973;margin:0}
+.cta{background:var(--ink);color:white;text-align:right;padding:48px 8%;display:flex;align-items:center;justify-content:space-between;gap:25px}
+.cta h2{font-size:31px;margin:0 0 8px}
+.cta p{color:#cbd8d2;line-height:1.8;margin:0;max-width:590px}
+.cta small{display:block;color:#91aaa0;margin-top:15px}
+.cta-action{text-align:center;min-width:180px}
+.cta-action .primary{min-width:160px}
+footer{padding:22px 7%;background:#0c2924;color:#a9beb5;font-size:12px;text-align:right}
+.modal{position:fixed;inset:0;background:#071d19b8;display:none;align-items:center;justify-content:center;padding:20px;z-index:5}
+.modal.open{display:flex}
+.modal-box{background:var(--paper);width:min(430px,100%);border-radius:20px;padding:28px;text-align:center}
+.modal-box h2{margin:0 0 8px}
+.modal-box p{color:var(--muted)}
+.modal-time{font-size:54px;color:var(--green);font-weight:900;font-variant-numeric:tabular-nums;margin:15px 0}
+.modal-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.secondary{border:1px solid #cbd6d0;background:white;color:var(--ink);border-radius:30px;padding:11px 22px;font-family:inherit;font-weight:700;cursor:pointer}
+.close{float:left;border:0;background:transparent;font-size:24px;cursor:pointer;color:var(--ink)}
+@media(max-width:700px){
+.page{margin:0;box-shadow:none}
+.navlinks{gap:16px}
+.navlinks a{font-size:12px}
+.brand{font-size:14px}
+nav{height:62px;padding:0 5%}
+.hero{grid-template-columns:1fr;gap:30px;padding:42px 7%}
+.hero-copy{grid-row:1}
+.timer-wrap{grid-row:2}
+.timer{width:210px;height:210px;border-width:19px}
+.time{font-size:39px}
+h1{font-size:39px}
+.hero-copy>p:not(.eyebrow){font-size:15px}
+.section{padding:40px 5%}
+.section h2,.research h2,.plan h2,.cta h2{font-size:25px}
+.methods{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.method{padding:19px 15px;min-height:190px}
+.method h3{font-size:16px}
+.method p{font-size:12px}
+.research{padding:42px 7%}
+.plan-grid{grid-template-columns:1fr;gap:22px}
+.plan{padding:42px 7% 50px}
+.cta{display:block;padding:40px 7%}
+.cta-action{margin-top:25px;text-align:right}
+.cta-action .primary{min-width:150px}
+}
+@media(max-width:390px){
+.methods{grid-template-columns:1fr}
+.method{min-height:unset}
+.navlinks{gap:10px}
+}
 </style>
 </head>
 <body>
-
-<header>
-<div class="logo">JUNO</div>
+<div class="page">
 <nav>
-<a href="#shop">SHOP</a>
-<a href="#about">ABOUT</a>
+<div class="brand">Study with <span style="color:var(--gold)">Judi</span></div>
+<div class="navlinks"><a href="#plan">الخطة</a><a href="#methods">الطرق</a></div>
 </nav>
+
+<header class="hero">
+<div class="timer-wrap">
+<div class="timer"><div class="timer-inner">
+<div class="time" id="heroTime">25:00</div>
+<div class="timer-label">دقيقة تركيز</div>
+</div></div>
+</div>
+<div class="hero-copy">
+<p class="eyebrow">دليل المذاكرة الذكية</p>
+<h1>ذاكر أذكى…<br>مش أطول</h1>
+<p>المذاكرة مش إنك تقعد ساعات قدام الكتاب. دي طرق بسيطة تخليك تفتكر أكتر وتضيع وقت أقل.</p>
+<button class="primary" id="startHero">ابدأ بأول طريقة</button>
+</div>
 </header>
 
-<div class="hero">
-<p>JUNO STUDIO</p>
-<h1>Make space for<br>what matters.</h1>
-<h2>Thoughtful digital products for a more organized life.</h2>
-<a class="btn" href="#shop">EXPLORE COLLECTION</a>
+<section class="section" id="methods">
+<div class="section-head">
+<h2>ست طرق تشتغل فعلًا</h2>
+<p>اختار اللي يناسب مذاكرتك وجرّبه أسبوع كامل قبل ما تحكم عليه.</p>
 </div>
-
-<section id="shop">
-<h2 class="section-title">The Collection</h2>
-<p class="sub">Simple tools. Better everyday routines.</p>
-
-<div class="products">
-
-<div class="product">
-<div class="cover">YOUR MONTH<br>YOUR PLAN</div>
-<div class="tag">FREE DOWNLOAD</div>
-<h3>Student Planner</h3>
-<p>Organize your study sessions, assignments, habits and weekly goals.</p>
-<div class="price">Free</div>
-<a href="planner.html">GET YOUR PLANNER →</a>
-</div>
-
-<div class="product">
-<div class="cover">STUDY<br>SMARTER</div>
-<div class="tag">COMING SOON</div>
-<h3>Digital Study Kit</h3>
-<p>A collection of study templates, revision trackers and planning tools.</p>
-<div class="price">$4.99</div>
-<a href="mailto:hello@junostudio.com">COMING SOON</a>
-</div>
-
+<div class="methods">
+<article class="method"><div class="dot" style="background:#82b8aa"></div><h3>بومودورو</h3><p>25 دقيقة تركيز كامل، وبعدها 5 دقايق راحة. سهلة ومش بتخليك تحس إن المذاكرة طويلة.</p></article>
+<article class="method"><div class="dot" style="background:#edb044"></div><h3>التكرار المتباعد</h3><p>راجع المادة بعد يوم، ثم بعد 3 أيام، ثم بعد أسبوع. المخ بيحفظ أكتر لما المراجعة تتباعد.</p></article>
+<article class="method"><div class="dot" style="background:#2f7565"></div><h3>الاسترجاع النشط</h3><p>اقفل الكتاب واكتب كل اللي فاكره عن الدرس. اللي نسيته هو اللي محتاج تركز عليه.</p></article>
+<article class="method"><div class="dot" style="background:#edb044"></div><h3>حل الامتحانات القديمة</h3><p>حل نماذج وأسئلة السنين اللي فاتت في وقت حقيقي، وتعرّف على نوع الأسئلة وإيقاعها قبل الامتحان.</p></article>
+<article class="method"><div class="dot" style="background:#2f7565"></div><h3>طريقة فاينمان</h3><p>اشرح الدرس لحد مش عارف عنه حاجة. أول ما تتعثر في الشرح تعرف فين الفجوة.</p></article>
+<article class="method"><div class="dot" style="background:#12372f"></div><h3>الخرائط الذهنية</h3><p>حوّل الدرس لفكرة في النص وفروع تطلع منها، توضّح العلاقات بين الأفكار بدل الحفظ الحرفي.</p></article>
 </div>
 </section>
 
-<section class="about" id="about">
-<h2 class="section-title">A little more intention.</h2>
-<p>JUNO Studio creates simple digital essentials to help you organize your time, focus on your goals and make room for what matters.</p>
+<section class="research">
+<h2>أكثر طريقتين أثبتوا فاعليتهم<br>بالبحث</h2>
+<p>مراجعة علمية لعشرة أساليب مذاكرة وجدت إن الاسترجاع النشط والتكرار المتباعد من أعلى الأساليب فائدة. وإن إعادة القراءة وتلوين الكتاب من أقلها.</p>
+<div class="source">المصدر: Dunlosky et al., 2013, Psychological Science in the Public Interest</div>
 </section>
 
-<footer>
-© 2026 JUNO Studio. All rights reserved.
-</footer>
+<section class="plan" id="plan">
+<h2>خطة يوم مذاكرة بسيطة</h2>
+<div class="plan-grid">
+<div class="plan-item"><h3>الصبح: المادة الصعبة</h3><p>ابدأ بالجزء اللي بتحتاجه وأنت دماغك لسه صاحية. 3 جلسات بومودورو تكفي.</p></div>
+<div class="plan-item"><h3>بعد الظهر: الاسترجاع</h3><p>اقفل الكتاب وحل أسئلة أو اشرح الدرس بصوت عالي. ده بيكشف الفجوات بدري.</p></div>
+<div class="plan-item"><h3>بالليل: مراجعة خفيفة</h3><p>راجع اللي ذاكرته النهارده في 10 دقايق قبل النوم، وكرره بعد يومين.</p></div>
+</div>
+</section>
 
-  <script>
-if ("serviceWorker" in navigator) {
-  window.addEventListener("load", () => {
-    navigator.serviceWorker.register("/sw.js");
-  });
+<section class="cta">
+<div>
+<h2>ابدأ الليلة بطريقة واحدة بس</h2>
+<p>اختار الاسترجاع النشط، اقفل الكتاب واكتب اللي فاكره. عشر دقايق كفاية تبدأ.</p>
+<small>Study with Judi · دليل للطلبة</small>
+</div>
+<div class="cta-action"><button class="primary" id="startNow">ابدأ الآن</button></div>
+</section>
+
+<footer>Study with Judi — خطوات صغيرة، ونتائج أفضل.</footer>
+</div>
+
+<div class="modal" id="timerModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+<div class="modal-box">
+<button class="close" id="closeModal" aria-label="إغلاق">×</button>
+<h2 id="modalTitle">جلسة تركيز</h2>
+<p>25 دقيقة تركيز، وبعدها خد راحة قصيرة.</p>
+<div class="modal-time" id="modalTime">25:00</div>
+<div class="modal-actions">
+<button class="primary" id="toggleTimer">ابدأ</button>
+<button class="secondary" id="resetTimer">إعادة ضبط</button>
+</div>
+</div>
+</div>
+
+<script>
+const modal=document.getElementById('timerModal');
+const modalTime=document.getElementById('modalTime');
+const heroTime=document.getElementById('heroTime');
+const toggle=document.getElementById('toggleTimer');
+let remaining=25*60,interval=null,running=false;
+
+function render(){
+const m=String(Math.floor(remaining/60)).padStart(2,'0');
+const s=String(remaining%60).padStart(2,'0');
+modalTime.textContent=heroTime.textContent=m+':'+s;
 }
+function openTimer(){modal.classList.add('open');render()}
+function pause(){
+clearInterval(interval);interval=null;running=false;
+toggle.textContent='استكمل';
+}
+function start(){
+if(running)return;
+running=true;toggle.textContent='إيقاف مؤقت';
+interval=setInterval(()=>{
+remaining--;render();
+if(remaining<=0){
+pause();
+toggle.textContent='انتهت الجلسة';
+document.getElementById('modalTitle').textContent='أحسنت! خلصت جلسة التركيز';
+}
+},1000);
+}
+document.getElementById('startHero').addEventListener('click',()=>{
+document.getElementById('methods').scrollIntoView({behavior:'smooth'});
+openTimer();start();
+});
+document.getElementById('startNow').addEventListener('click',()=>{
+openTimer();start();
+});
+toggle.addEventListener('click',()=>{
+if(running)pause();
+else{
+if(remaining===0){
+remaining=25*60;
+document.getElementById('modalTitle').textContent='جلسة تركيز';
+render();
+}
+start();
+}
+});
+document.getElementById('resetTimer').addEventListener('click',()=>{
+pause();remaining=25*60;
+document.getElementById('modalTitle').textContent='جلسة تركيز';
+toggle.textContent='ابدأ';render();
+});
+document.getElementById('closeModal').addEventListener('click',()=>modal.classList.remove('open'));
+modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('open')});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')modal.classList.remove('open')});
+render();
 </script>
-
-</body>
-</html>
 </body>
 </html>
